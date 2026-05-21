@@ -1,0 +1,42 @@
+header {
+    height: 300px;
+    background-image: url("../kepek/erdohatter.png");
+}
+
+h1 {
+    background-color: rgba(0, 0, 0, 0.4);
+    font-family: Georgia, serif;
+    color: #f4ebd0;
+    font-weight: bolder;
+}
+
+.nav-custom {
+    background-color: #4a2c11;
+}
+
+h2 {
+    color: #2d5a27;
+    border-left: 4px solid #2d5a27;
+    font-variant: small-caps;
+    padding: 8px 12px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+p {
+    text-align: justify;
+    text-indent: 20px;
+}
+
+li {
+    float: left;
+    margin-left: 30px;
+}
+
+tr:first-child {
+    text-transform: uppercase;
+}
